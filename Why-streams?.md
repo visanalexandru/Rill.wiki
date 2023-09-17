@@ -49,7 +49,7 @@ public static void main(String[] args) throws IOException {
 
 You can see that streams are more declarative and lead to easier-to-read code.
 
-### Pipeline parallelism
+## Pipeline parallelism
 
 When writing code using stream processing, we are essentially building a pipeline. Data flows from the source to the sink.
 
