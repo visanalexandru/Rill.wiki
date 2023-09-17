@@ -5,4 +5,4 @@ This wiki was created to document the development of Rill, a stream-based progra
 
 # Table of contents
 
-1. [Why streams?](Why-streams?.md)
+1. [[Why streams?]]
