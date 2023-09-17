@@ -42,4 +42,4 @@ public static void main(String[] args) throws IOException {
 }
 ```
 
-You can see that streams are more declarative and lead to more concise code.
+You can see that streams are more declarative and lead to easier-to-read code.
