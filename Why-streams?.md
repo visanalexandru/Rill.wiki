@@ -1,6 +1,6 @@
 # Streams
 
-According to [Wikipedia](https://en.wikipedia.org/wiki/Stream_(computing)), a stream is a sequence of data elements made available over time. A stream can be tought of as items on a conveyor belt. For example, I/O devices can be interpreted as streams because they produce and consume potentially unlimited data over time. 
+According to [Wikipedia](https://en.wikipedia.org/wiki/Stream_(computing)), a stream is a sequence of data elements made available over time. A stream can be thought of as items on a conveyor belt. For example, I/O devices can be interpreted as streams because they produce and consume potentially unlimited data over time. 
 
 Many programming languages implement streams through standard or third-party libraries. They are used primarily to improve the readability of code that processes data.
 
