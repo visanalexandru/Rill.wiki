@@ -64,4 +64,6 @@ graph TD;
     GreaterThan10 --> Sum;
     Sum --> StdOut;
 ```
+Notice that we have split a task into a sequence of processing stages. Each kernel takes the result from the previous stage as input and immediately passes the results downstream. Also, each kernel performs a self-contained action.
 
+Similar to an automobile assembly line, where each station simultaneously works on a partly assembled car, the kernels can work in parallel.
