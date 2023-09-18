@@ -1,0 +1,1 @@
+The objective of this project is to develop a programming language that is specialized in the processing of data streams.
