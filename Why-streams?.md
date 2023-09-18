@@ -1,8 +1,8 @@
 # Overview
 
-Before we build a stream-based programming language, we need to understand what streams are and why we should use them.
-
 According to [Wikipedia](https://en.wikipedia.org/wiki/Stream_(computing)), a stream is a sequence of data elements made available over time. A stream can be thought of as items on a conveyor belt. For example, I/O devices can be interpreted as streams because they produce and consume potentially unlimited data over time. 
+
+We will enumerate some advantages of viewing streams as the central objects of computation.
 
 ## Code readability
 
